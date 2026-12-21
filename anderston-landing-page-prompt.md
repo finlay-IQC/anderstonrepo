@@ -3,9 +3,9 @@
 > **Before you build: open items to confirm with Iain.** Everything marked **[CONFIRM]** below is missing from the onboarding form or needs sign-off before launch. Do not guess at these on the live page.
 >
 > 1. The phone number to show on the page. The form gave 07740 195765, which looks like a mobile. Check Iain is happy for it to be public, or get an office number.
-> 2. Years in business, number of completed projects, and named client projects (with photos) we can show.
+> 2. Years in business and number of completed projects. Also: are we allowed to name Anderson Strathern and Eden Mill on the page, and what was each job (type of space, location)?
 > 3. Testimonials, or a Google review rating and count.
-> 4. Project photography: a Drive link or a website image export.
+> 4. Which project photos to use for the hero. Photography is now supplied (see Part 1, item 8); pick the strongest finished-interior shot.
 > 5. Does Anderston offer in-house design, or do they deliver to the client's designer or architect? Or both? This changes the mechanism and FAQ copy.
 > 6. Which sectors to lead with: retail, hospitality, office, leisure, other? The form says "key decision maker in a business" only.
 > 7. Typical programme length and whether they work out of hours or phase works around live trading. Do not claim either until confirmed.
@@ -108,10 +108,21 @@ Fill this section before building.
 8. **Proof**
    Use any of the following:
 
-   - Project photos: **[CONFIRM — not provided]**
+   - Project photos (supplied, three Google Drive folders, roughly 100 professional photos in total):
+     - **Anderson Strathern** (20 photos): https://drive.google.com/drive/folders/1nloZAQ4KLe4ANlBi91i5fG4LOkC_gIlE
+     - **Eden Mill** (folder named "GLA_JRRD_Eden Mill", 55+ photos plus an "Eden Mill x BoConcept" PDF): https://drive.google.com/drive/folders/1sxKFpl6HSyWjNX_HLR3P3Hru_mUBZGVW
+     - **Highlights** (22 photos, a mix of projects): https://drive.google.com/drive/folders/1-bvx2_8v8RF8ONljafz1F85pSvlrFWQi
+
+     How to use them:
+     - The build tool cannot read Google Drive links. Download the chosen photos into `/funnel/images/` before building, and reference them by local path.
+     - The originals are 1–11MB each. Resize to a max of 1920px wide (1200px for grid images), export as WebP (with a JPG fallback if needed), and keep each file under about 300KB. Rename files descriptively (e.g. `anderson-strathern-reception.webp`), not camera names like `P1000367-Enhanced-NR-Edit.jpg`.
+     - Use 8–12 images across the page, not all 100. Pick finished, well-lit interiors first, then joinery and finish close-ups.
+     - Use the best Highlights or Anderson Strathern shot for the hero. Use a mix of all three folders in the proof gallery so it shows range.
+     - Write alt text describing what is in each photo.
+     - Captions: project name + type of space only, e.g. "Anderson Strathern, office fit-out" or "Eden Mill". **[CONFIRM]** the project type, location and permission to name each client before launch. Until confirmed, use the folder name only and do not invent locations, sizes, programmes or outcomes.
    - Testimonials: **[CONFIRM — not provided]**
    - Google review rating and count: **[CONFIRM — not provided]**
-   - Specific project examples with outcomes (e.g. "Bar refit, Glasgow — joinery made in our own workshop, open on schedule"): **[CONFIRM — not provided]**
+   - Specific project examples with outcomes: Anderson Strathern and Eden Mill are the two named projects. Outcomes, locations and scope: **[CONFIRM — not provided]**
    - Years in business: **[CONFIRM — not provided]**
    - Number of completed projects: **[CONFIRM — not provided]**
    - Average project value: around £125,000 (confirmed on intake form)
@@ -204,7 +215,7 @@ Step 3: "If you have drawings, a design pack or photos of the space, have them t
 Reinforcement line: "We'll be in touch very soon. Make sure your phone is on and you can take a short call."
 Help line: "If you don't hear from us within [X hours — CONFIRM], call us directly on 07740 195765."
 
-Images: show images of past fit-out and shopfitting projects (use placeholders if not yet provided).
+Images: show 3–4 images of past projects from the supplied photo folders (Part 1, item 8), different from the ones used in the landing page hero.
 FAQs: use the same FAQ section that is on the main page.
 
 ---
@@ -268,7 +279,7 @@ Include:
 - The CTA button should scroll to the form/survey section.
 
 Avoid generic CTAs like: Submit / Learn More / Get Started.
-Full-bleed background image (use a high-quality finished commercial interior or joinery photo from the client, placeholder if not yet provided).
+Full-bleed background image (use the strongest finished commercial interior photo from the supplied Highlights or Anderson Strathern folders, see Part 1, item 8).
 NO flat colour background in the hero. Dark overlay on the image so text is readable.
 Eyebrow line, headline, subline, and CTA centred over the image. Hero must be 90–100vh tall on desktop, 80vh on mobile.
 The image does the selling. The copy is minimal.
@@ -348,7 +359,7 @@ Use 4–5 proof items.
 
 If testimonials are too long, shorten them into punchy cards while preserving the real meaning.
 This section must be visually dominant. Use a full-width image gallery or a 2×2 grid of project images.
-Each image gets a 1-line caption only (e.g. project type + location + outcome, such as "Restaurant fit-out, Edinburgh"). If no real images are provided, use large, clearly labelled image placeholder blocks (minimum 400px tall each). Do NOT skip this section or replace it with text.
+Each image gets a 1-line caption only (project name + type of space, e.g. "Anderson Strathern, office fit-out"). Use real photos from all three supplied folders (Anderson Strathern, Eden Mill, Highlights). Do NOT skip this section or replace it with text.
 No testimonial cards with grey backgrounds and speech marks. If a testimonial is used, overlay it on a project image with a dark background.
 
 ### 8. FAQ
