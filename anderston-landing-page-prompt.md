@@ -2,15 +2,14 @@
 
 > **Before you build: open items to confirm with Iain.** Everything marked **[CONFIRM]** below is missing from the onboarding form or needs sign-off before launch. Do not guess at these on the live page.
 >
-> 1. GHL qualification form embed code (not built yet).
-> 2. The phone number to show on the page. The form gave 07740 195765, which looks like a mobile. Check Iain is happy for it to be public, or get an office number.
-> 3. Years in business, number of completed projects, and named client projects (with photos) we can show.
-> 4. Testimonials, or a Google review rating and count.
-> 5. Project photography: a Drive link or a website image export.
-> 6. Does Anderston offer in-house design, or do they deliver to the client's designer or architect? Or both? This changes the mechanism and FAQ copy.
-> 7. Which sectors to lead with: retail, hospitality, office, leisure, other? The form says "key decision maker in a business" only.
-> 8. Typical programme length and whether they work out of hours or phase works around live trading. Do not claim either until confirmed.
-> 9. Subdomain for the funnel (suggested: `enquire.anderstongroup.co.uk`).
+> 1. The phone number to show on the page. The form gave 07740 195765, which looks like a mobile. Check Iain is happy for it to be public, or get an office number.
+> 2. Years in business, number of completed projects, and named client projects (with photos) we can show.
+> 3. Testimonials, or a Google review rating and count.
+> 4. Project photography: a Drive link or a website image export.
+> 5. Does Anderston offer in-house design, or do they deliver to the client's designer or architect? Or both? This changes the mechanism and FAQ copy.
+> 6. Which sectors to lead with: retail, hospitality, office, leisure, other? The form says "key decision maker in a business" only.
+> 7. Typical programme length and whether they work out of hours or phase works around live trading. Do not claim either until confirmed.
+> 8. Subdomain for the funnel (suggested: `enquire.anderstongroup.co.uk`).
 
 ---
 
@@ -69,17 +68,13 @@ Fill this section before building.
 
 6. **Qualification form/survey embed code**
 
-   ```
-   [NONE PROVIDED YET — GHL form to be built. Use a clearly labelled placeholder block, min-height 745px, so there is no layout shift when the real embed goes in.]
-   ```
-
-   When the GHL form is built it will follow this format (swap the form ID):
+   Use this exact GHL embed code. Do not change the form ID, attributes or script.
 
    ```html
    <iframe
-       src="https://api.leadconnectorhq.com/widget/form/FORM_ID_HERE"
+       src="https://api.leadconnectorhq.com/widget/form/CYOqh5xNotoSwlq3rIlR"
        style="width:100%;height:100%;border:none;border-radius:8px"
-       id="inline-FORM_ID_HERE"
+       id="inline-CYOqh5xNotoSwlq3rIlR"
        data-layout="{'id':'INLINE'}"
        data-trigger-type="alwaysShow"
        data-trigger-value=""
@@ -87,26 +82,21 @@ Fill this section before building.
        data-activation-value=""
        data-deactivation-type="neverDeactivate"
        data-deactivation-value=""
-       data-form-name="Anderston Fit-Out Enquiry"
-       data-height="745"
-       data-layout-iframe-id="inline-FORM_ID_HERE"
-       data-form-id="FORM_ID_HERE"
+       data-form-name="Anderston Form"
+       data-height="697"
+       data-layout-iframe-id="inline-CYOqh5xNotoSwlq3rIlR"
+       data-form-id="CYOqh5xNotoSwlq3rIlR"
        data-cookie-consent="true"
        data-cookie-consent-provider="auto"
-       title="Anderston Fit-Out Enquiry"
+       title="Anderston Form"
    >
    </iframe>
    <script src="https://link.msgsndr.com/js/form_embed.js"></script>
    ```
 
-   Suggested GHL form questions (for whoever builds the form, not for the page build):
-   - Full name, company name, job title / role, email, phone
-   - Type of space (retail / hospitality / office / leisure / other)
-   - Project location (town or postcode)
-   - Approximate project budget (under £25k / £25k–£75k / £75k–£150k / £150k–£300k / £300k+). Under £25k should route to a polite decline, not a booking.
-   - Target start or opening date
-   - Do you already have a design or designer? (Yes, complete / In progress / No, need help)
-   - Are you the decision maker for this project? (Yes / Joint / No)
+   Wrap the iframe in a container with `min-height: 697px` (matching `data-height`) so there is no layout shift while the form loads. Load `form_embed.js` once only, at the end of the form section or before `</body>`.
+
+   The redirect to thank-you.html is set in the GHL form settings, not in the page code. **[CONFIRM]** the form's on-submit redirect points to the live thank-you.html URL once the domain is set.
 
 7. **Pricing qualification** (use on the page to filter low-budget traffic)
    Minimum project budget accepted: £25,000.
@@ -324,7 +314,7 @@ Build the mechanism around exactly that:
 - **Own joinery workshop.** Bespoke counters, displays, panelling and fixtures made by their own joiners.
 - **Own spray shop.** Finishes controlled in-house, matched to the spec.
 
-Do not invent process steps, guarantees, timeframes, warranties or systems the client has not confirmed. **[CONFIRM]** whether to add "in-house design" or "we work with your designer/architect" once Iain answers open item 6.
+Do not invent process steps, guarantees, timeframes, warranties or systems the client has not confirmed. **[CONFIRM]** whether to add "in-house design" or "we work with your designer/architect" once Iain answers open item 5.
 
 Lead with a large, full-width project photo or a 2-column image grid (ideally workshop or spray shop shots next to the finished installed piece). Put the 3–4 differentiator points as short overlaid captions or alongside the image, not as standalone text blocks floating on white.
 
@@ -378,8 +368,8 @@ Keep answers short and honest. Do not over-promise. Do not promise out-of-hours 
 Include:
 - Short headline (e.g. "Tell us about your project").
 - One-sentence reassurance (e.g. "It takes under 2 minutes and there's no obligation.").
-- Embedded form/survey code from Part 1.
-- Clear placeholder if embed code was not provided (min-height 745px).
+- The exact GHL embed code from Part 1 (form ID CYOqh5xNotoSwlq3rIlR).
+- Form container with min-height 697px to prevent layout shift.
 - Every CTA button on the page should scroll here.
 
 ### 10. Final CTA
