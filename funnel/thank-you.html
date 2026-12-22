@@ -25,22 +25,10 @@
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700&f[]=satoshi@400,500,700&display=swap">
   <link rel="stylesheet" href="styles.css">
 
-  <!-- Meta Pixel: Lead conversion. Only on this page (reached via the GHL form redirect).
-       Fires once per browser session so a refresh doesn't count the lead twice.
-       eventID is stored as "anderston_lead_event_id" for CAPI deduplication if added later. -->
-  <script>
-  (function () {
-    try {
-      if (sessionStorage.getItem('anderston_lead_fired')) return;
-      var id = 'lead_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10);
-      fbq('track', 'Lead', { content_name: 'Anderston Fit-Out Enquiry' }, { eventID: id });
-      sessionStorage.setItem('anderston_lead_fired', '1');
-      sessionStorage.setItem('anderston_lead_event_id', id);
-    } catch (e) {
-      fbq('track', 'Lead', { content_name: 'Anderston Fit-Out Enquiry' });
-    }
-  })();
-  </script>
+  <!-- Meta Lead event is NOT fired from this page on purpose.
+       Lead is sent server-side by the GHL workflow "CAPI Lead" (Meta Conversion API action
+       straight after the Anderston Form "Form Submitted" trigger). Firing it here as well would
+       double-count every lead. This page sends PageView only (base pixel above). -->
 </head>
 <body>
   <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1150119077845240&ev=PageView&noscript=1"></noscript>
